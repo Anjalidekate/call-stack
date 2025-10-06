@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Call Stack App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1 class="app-header">The Call Stack</h1>
+
+    <div class="content-wrapper"> 
+        <div class="card-stack-wrapper">
+            <div class="stack-controls-left">
+                <button id="up-btn">↑</button>
+                <button id="down-btn">↓</button>
+                <button id="add-btn">+</button>
+            </div>
+
+            <div class="card-stack">
+                </div> 
+        </div>
+
+        <div class="right-panel">
+        </div>
+
+    </div>
+    <form class="new-call-form" style="display: none;">
+        <h3>New Call</h3>
+        <input required type="text" placeholder="Image URL">
+        <input required type="text" placeholder="Full Name">
+        <input required type="text" placeholder="Home Town">
+        <input required type="text" placeholder="Purpose">
+        
+        <div class="category">
+            <label class="black"><input type="checkbox" name="category" value="emergency"> Emergency</label>
+            <label class="purple"><input type="checkbox" name="category" value="important"> Important</label>
+            <label class="orange"><input type="checkbox" name="category" value="urgent" > Urgent</label>
+            <label class="teal"><input type="checkbox" name="category" value="no-rush" > No Rush</label>
+        </div>
+        
+        <div class="form-actions">
+            <button class="create-btn" type="submit">Create Note</button>
+            <button class="close-btn" type="button">Close</button>
+        </div>
+    </form>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
